@@ -1,0 +1,7 @@
+{
+  "active": {"provider": "9router", "model": ""},
+  "providers": [
+    {"name": "9router", "base_url": "http://localhost:20128/v1", "api_key": ""},
+    {"name": "deepseek", "base_url": "https://api.deepseek.com", "api_key": ""}
+  ]
+}

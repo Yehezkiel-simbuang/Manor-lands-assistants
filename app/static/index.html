@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asisten Manor Lords</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg hidden>
+    <defs>
+      <g id="i-history"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></g>
+      <g id="i-map"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g>
+      <g id="i-flag"><path d="M5 21V4M5 4h12l-2.5 4L17 12H5"/></g>
+      <g id="i-chat"><path d="M21 12a8 8 0 0 1-8 8H4l1.8-3.2A8 8 0 1 1 21 12Z"/></g>
+      <g id="i-chip"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g>
+      <g id="i-sliders"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h9M17 18h3"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="18" r="2"/></g>
+      <g id="i-pause"><path d="M9 5v14M15 5v14"/></g>
+      <g id="i-play"><path d="M7 4.5v15l12-7.5Z"/></g>
+      <g id="i-send"><path d="M12 19V5M5 12l7-7 7 7"/></g>
+      <g id="i-plus"><path d="M12 5v14M5 12h14"/></g>
+      <g id="i-edit"><path d="M21.2 6.8a2.8 2.8 0 0 0-4-4L4 16l-1 5 5-1ZM15 5l4 4"/></g>
+      <g id="i-trash"><path d="M3 6h18M8 6V4h8v2M19 6l-1 15H6L5 6M10 11v6M14 11v6"/></g>
+      <g id="i-check"><path d="M20 6 9 17l-5-5"/></g>
+      <g id="i-back"><path d="M19 12H5M12 19l-7-7 7-7"/></g>
+      <g id="i-refresh"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></g>
+      <g id="i-up"><path d="M7 10v11M15 6l-1 4h5.5a2 2 0 0 1 2 2.4l-1.4 7A2 2 0 0 1 18 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3l4-7.5A3 3 0 0 1 15 6Z"/></g>
+      <g id="i-down"><path transform="rotate(180 12 12)" d="M7 10v11M15 6l-1 4h5.5a2 2 0 0 1 2 2.4l-1.4 7A2 2 0 0 1 18 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3l4-7.5A3 3 0 0 1 15 6Z"/></g>
+      <g id="i-house"><path d="m3 11 9-8 9 8M5 9.5V21h14V9.5M10 21v-6h4v6"/></g>
+      <g id="i-trade"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></g>
+      <g id="i-note"><path d="M6 3h8l5 5v13H6ZM14 3v5h5M9 13h7M9 17h5"/></g>
+      <g id="i-eye"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></g>
+      <g id="i-question"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.3a2.8 2.8 0 0 1 5.4 1c0 1.8-2.7 2.3-2.7 4M12 17.5v.01"/></g>
+      <g id="i-list"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></g>
+      <g id="i-berries"><circle cx="8" cy="16" r="4"/><circle cx="16.5" cy="15" r="4"/><path d="M8 12c0-4 3-7 7-9M16.5 11c0-3-1-5-1.5-8"/></g>
+      <g id="i-animals"><path d="M12 13c-3 0-5.5 3-5.5 5.2 0 3 3.5 1.8 5.5 1.8s5.5 1.2 5.5-1.8C17.5 16 15 13 12 13Z"/><circle cx="5" cy="11" r="1.7"/><circle cx="9.5" cy="6" r="1.7"/><circle cx="14.5" cy="6" r="1.7"/><circle cx="19" cy="11" r="1.7"/></g>
+      <g id="i-fish"><path d="M3 12c3-5 9-6 14-1l4-4v10l-4-4c-5 5-11 4-14-1ZM8 11.5v.01"/></g>
+      <g id="i-stone"><path d="m4 19 2-8 6-5 6 3 3 10ZM6 11l5 1 1-6M11 12l3 7"/></g>
+      <g id="i-iron"><path d="M3 10c5-6 13-6 18 0M12 5.5V21"/></g>
+      <g id="i-clay"><path d="M8 4h8M9.5 4C9.5 8 5 9 5 14c0 4 3 7 7 7s7-3 7-7c0-5-4.500-6-4.500-10M6 12h12"/></g>
+      <g id="i-salt"><path d="m12 3 7 4v10l-7 4-7-4V7ZM5 7l7 4 7-4M12 11v10"/></g>
+      <g id="i-fertility"><path d="M12 21V4M12 11c-3 0-4-2-4-4 3 0 4 2 4 4ZM12 11c3 0 4-2 4-4-3 0-4 2-4 4ZM12 17c-3 0-4-2-4-4 3 0 4 2 4 4ZM12 17c3 0 4-2 4-4-3 0-4 2-4 4Z"/></g>
+    </defs>
+  </svg>
+
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="icon.svg" alt="" width="36" height="36">
+      <div><strong>Asisten</strong><span>Manor Lords</span></div>
+    </div>
+    <nav aria-label="Halaman">
+      <a href="#saran"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-history"/></svg>Riwayat saran</a>
+      <a href="#wilayah"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-map"/></svg>Wilayahku</a>
+      <a href="#strategi"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flag"/></svg>Strategi</a>
+      <a href="#tanya"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg>Tanya</a>
+      <a href="#model"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chip"/></svg>Model AI</a>
+      <a href="#pengaturan"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sliders"/></svg>Pengaturan</a>
+    </nav>
+    <div class="side-status">
+      <p id="state" class="state" role="status">Menghubungkan</p>
+      <dl>
+        <div><dt>Pemicu</dt><dd id="side-trigger"></dd></div>
+        <div><dt>Wilayah</dt><dd id="side-region"></dd></div>
+        <div><dt>Model</dt><dd id="side-model"></dd></div>
+      </dl>
+      <button id="pause" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pause"/></svg><span>Jeda saran</span></button>
+      <div class="languages" role="group" aria-label="Bahasa">
+        <button type="button" data-lang="id" lang="id">Indonesia</button>
+        <button type="button" data-lang="en" lang="en">English</button>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <p id="notice" class="notice" role="status" hidden><span></span> <a></a></p>
+
+    <section id="page-saran" hidden>
+      <header class="page-head">
+        <div><h1>Riwayat saran</h1><p>Lihat lagi saran yang muncul beserta gambar layarnya, lalu tandai mana yang membantu dan mana yang keliru.</p></div>
+        <button type="button" data-clear="tip"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trash"/></svg><span>Hapus semua</span></button>
+      </header>
+      <div id="filters" class="segmented" role="group" aria-label="Saring saran">
+        <button type="button" data-filter="all" aria-pressed="true">Semua <span></span></button>
+        <button type="button" data-filter="" aria-pressed="false">Belum dinilai <span></span></button>
+        <button type="button" data-filter="good" aria-pressed="false">Membantu <span></span></button>
+        <button type="button" data-filter="bad" aria-pressed="false">Keliru <span></span></button>
+      </div>
+      <div class="review">
+        <div id="tips" class="tip-list"></div>
+        <div id="detail" class="detail" tabindex="-1" aria-label="Detail saran"></div>
+      </div>
+    </section>
+
+    <section id="page-wilayah" hidden>
+      <header class="page-head">
+        <div><h1>Wilayahku</h1><p>Asisten mencatat sendiri yang terlihat di layar selama kamu bermain. Jika ada yang salah atau kurang, kamu bisa mengubahnya.</p></div>
+        <a class="btn primary" href="#wilayah/tambah"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Tambah wilayah</a>
+      </header>
+      <p id="flash" class="flash" role="status"></p>
+      <div class="with-side">
+        <div id="regions"></div>
+        <aside class="side" aria-label="Permainan dan hal yang perlu dipastikan">
+          <div id="pending"></div>
+          <div class="card game-bar">
+            <label for="game">Permainan</label>
+            <select id="game"></select>
+            <div class="tools">
+              <button type="button" id="new-game"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg><span>Mulai baru</span></button>
+              <button type="button" id="rename-game"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-edit"/></svg><span>Ganti nama</span></button>
+              <button type="button" id="delete-game" class="quiet-danger"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trash"/></svg><span>Hapus</span></button>
+            </div>
+            <p class="help">Setiap permainan memiliki catatannya sendiri, jadi permainan baru tidak tercampur dengan yang lama.</p>
+          </div>
+          <p id="game-error" class="error" role="alert"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="page-wilayah-form" hidden>
+      <a class="back-link" href="#wilayah"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-back"/></svg>Wilayahku</a>
+      <header class="page-head"><div><h1 id="region-title"></h1><p>Isi yang kamu ketahui saja. Sisanya akan dicatat asisten dari layar.</p></div></header>
+      <form id="region">
+        <div class="name-field">
+          <label for="region-name" class="field-label">Nama wilayah</label>
+          <input id="region-name" maxlength="60" required pattern="[^\/]+" title="Jangan memakai garis miring" aria-describedby="region-help" autocomplete="off">
+          <p id="region-help" class="help">Samakan dengan nama di bagian tengah atas layar game agar asisten mengenalinya.</p>
+        </div>
+        <div id="parts" class="segmented" role="group" aria-label="Bagian isian">
+          <button type="button" data-part="resources" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-berries"/></svg><span>Sumber daya</span></button>
+          <button type="button" data-part="built" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-house"/></svg><span>Bangunan</span></button>
+          <button type="button" data-part="trade" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trade"/></svg><span>Perdagangan</span></button>
+          <button type="button" data-part="note" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-note"/></svg><span>Catatan</span></button>
+        </div>
+        <div data-panel="resources">
+          <p class="help">Lihat ikon bulat di peta. Ikon bermahkota berarti sumber dayanya melimpah.</p>
+          <div id="resources" class="card rows"></div>
+        </div>
+        <div data-panel="built" hidden>
+          <p class="help">Centang bangunan yang sudah berdiri di wilayah ini.</p>
+          <div id="built" class="card checks"></div>
+        </div>
+        <div data-panel="trade" hidden>
+          <p class="help">Centang barang yang sedang kamu perdagangkan agar asisten bisa menilai pilihanmu. Kosongkan jika belum berdagang.</p>
+          <div id="goods" class="card goods"></div>
+        </div>
+        <div data-panel="note" hidden>
+          <label for="region-note" class="help">Hal lain yang perlu diingat asisten. Boleh kosong.</label>
+          <textarea id="region-note" rows="5" maxlength="300" placeholder="Misalnya: sumur saya sudah ada di dekat gereja"></textarea>
+        </div>
+        <div class="savebar">
+          <p class="error" role="alert"></p>
+          <span id="region-saved" role="status"></span>
+          <a class="btn" href="#wilayah">Batal</a>
+          <button class="primary" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span>Simpan</span></button>
+        </div>
+      </form>
+    </section>
+
+    <section id="page-strategi" hidden>
+      <header class="page-head"><div><h1>Strategi</h1><p id="strategy-about"></p></div>
+        <div class="picks">
+          <label id="strategy-game-pick" class="pick" hidden>Permainan <select id="strategy-game"></select></label>
+          <label id="strategy-pick" class="pick" hidden>Wilayah <select id="strategy-region"></select></label>
+        </div></header>
+      <p id="strategy-other" class="notice" role="status" hidden><span></span> <button type="button" class="link" id="strategy-use">Pakai permainan ini</button></p>
+      <p id="strategy-error" class="error" role="alert"></p>
+      <div id="strategy"></div>
+    </section>
+
+    <section id="page-tanya" class="chat" hidden>
+      <header class="page-head">
+        <div><h1>Tanya</h1><p>Bingung dengan cara kerja game? Tanyakan di sini.</p></div>
+        <button type="button" data-clear="question"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trash"/></svg><span>Hapus semua</span></button>
+      </header>
+      <div class="with-side">
+      <div class="chat-main">
+      <div id="questions" class="thread"></div>
+      <form id="ask" class="composer">
+        <label for="question" class="sr-only">Pertanyaanmu</label>
+        <textarea id="question" rows="2" maxlength="1000" required placeholder="Tulis pertanyaanmu"></textarea>
+        <div class="composer-foot">
+          <label class="check"><input type="checkbox" id="with-shot" disabled> <span id="shot-label"></span></label>
+          <button class="primary" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-send"/></svg><span>Kirim</span></button>
+        </div>
+        <p class="error" role="alert"></p>
+      </form>
+      </div>
+      <aside class="side">
+        <div class="card side-card">
+          <h2 class="with-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-question"/></svg><span>Contoh pertanyaan</span></h2>
+          <div id="suggestions" class="suggestions"></div>
+        </div>
+        <div class="card side-card">
+          <h2 class="with-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-map"/></svg><span>Yang dipakai untuk menjawab</span></h2>
+          <p>Catatan wilayah <strong id="ask-region"></strong>, angka terakhir dari layarmu, dan beberapa pertanyaan sebelumnya.</p>
+          <p><a href="#wilayah">Periksa catatan wilayah</a></p>
+        </div>
+      </aside>
+      </div>
+    </section>
+
+    <section id="page-model" hidden>
+      <header class="page-head">
+        <div><h1>Model AI</h1><p>AI membuat saran lebih mendalam dan menjawab pertanyaanmu. Model diuji dahulu sebelum dipakai, dan setiap pengujian memakai sedikit kuota.</p></div>
+        <button type="button" id="reload-models"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-refresh"/></svg><span>Muat ulang</span></button>
+      </header>
+      <h2>Provider</h2>
+      <div id="providers" class="providers"></div>
+      <div class="table-tools">
+        <h2>Daftar model</h2>
+        <label for="filter" class="sr-only">Cari model</label>
+        <input id="filter" type="search" placeholder="Cari model">
+      </div>
+      <p id="model-error" class="error" role="alert"></p>
+      <div class="card table-wrap">
+        <table>
+          <thead><tr><th>Model</th><th>Uji gambar</th><th><span class="sr-only">Pilihan</span></th></tr></thead>
+          <tbody id="models"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="page-pengaturan" hidden>
+      <header class="page-head">
+        <div><h1>Pengaturan</h1><p>Atur seberapa sering asisten menemanimu.</p></div>
+      </header>
+      <div class="with-side">
+      <form id="settings">
+        <fieldset>
+          <legend>Kapan saran muncul</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="trigger" value="hotkey" checked>
+              <span><strong>Saat tombol ditekan</strong>Saran hanya muncul jika kamu memintanya.</span></label>
+            <label class="choice"><input type="radio" name="trigger" value="interval">
+              <span><strong>Otomatis</strong>Saran muncul berkala selama game aktif. Jika AI menilai tidak ada yang penting, tidak ada yang ditampilkan.</span></label>
+          </div>
+        </fieldset>
+        <div class="card rows">
+          <div class="row" data-for="hotkey">
+            <label for="hotkey">Tombol saran</label>
+            <select id="hotkey">
+              <option>F6</option><option>F7</option><option>F8</option><option>F9</option><option>F10</option>
+              <option>Ctrl+Shift+S</option><option>Ctrl+Shift+T</option>
+            </select>
+          </div>
+          <div class="row" data-for="interval">
+            <label for="interval">Jarak antarsaran<small>15 sampai 3600 detik</small></label>
+            <span class="unit"><input id="interval" type="number" min="15" max="3600" required> detik</span>
+          </div>
+          <div class="row">
+            <label for="overlay">Lama kotak saran tampil<small>5 sampai 60 detik</small></label>
+            <span class="unit"><input id="overlay" type="number" min="5" max="60" required> detik</span>
+          </div>
+          <div class="row">
+            <label for="limit">Batas panggilan AI per hari<small id="limit-help"></small></label>
+            <span class="unit"><input id="limit" type="number" min="0" max="5000" required> kali</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="primary" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span>Simpan</span></button>
+          <span id="saved" role="status"></span>
+        </div>
+        <p class="error" role="alert"></p>
+      </form>
+      <aside class="side">
+        <h2>Contoh kotak saran</h2>
+        <article class="parchment"><h3>Kayu bakar mulai menipis</h3>
+          <div><p>Kayu bakar (firewood) tinggal sedikit. Tambah satu keluarga di Woodcutter's Lodge sebelum musim dingin.</p><p class="source">Dari angka di layarmu</p></div></article>
+        <p class="help">Di dalam game, kotak ini muncul di kanan atas dan tidak menghalangi klikmu.</p>
+        <button type="button" id="preview"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-eye"/></svg><span>Coba kotak saran</span></button>
+      </aside>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="confirm" aria-labelledby="confirm-text">
+    <form method="dialog">
+      <p id="confirm-text" class="dialog-text"></p>
+      <div class="dialog-actions">
+        <button value="no">Batal</button>
+        <button value="yes" class="danger" id="confirm-yes">Hapus</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="game-dialog" aria-labelledby="game-title">
+    <form id="game-form">
+      <h2 id="game-title">Ganti nama permainan</h2>
+      <label for="game-name">Nama</label>
+      <input id="game-name" required maxlength="60" autocomplete="off">
+      <p class="error" role="alert"></p>
+      <div class="dialog-actions">
+        <button type="button" data-close>Batal</button>
+        <button type="submit" class="primary">Simpan</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="provider-dialog" aria-labelledby="provider-title">
+    <form id="add-provider">
+      <h2 id="provider-title">Tambah provider</h2>
+      <label for="p-name">Nama</label>
+      <input id="p-name" required pattern="[A-Za-z0-9_.\-]{1,40}" title="Huruf, angka, titik, strip, atau garis bawah">
+      <label for="p-url">URL</label>
+      <input id="p-url" type="url" required aria-describedby="p-url-help">
+      <p id="p-url-help" class="help">Harus berformat OpenAI, biasanya berakhiran /v1.</p>
+      <label for="p-key">API key</label>
+      <input id="p-key" type="password" autocomplete="off" aria-describedby="p-key-help">
+      <p id="p-key-help" class="help"></p>
+      <p class="error" role="alert"></p>
+      <div class="dialog-actions">
+        <button type="button" data-close>Batal</button>
+        <button type="submit" class="primary">Simpan provider</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="en.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
