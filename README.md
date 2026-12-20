@@ -70,3 +70,12 @@ The assistant cannot tell which save is loaded. On the **My region** page, press
 - [docs/DATA.md](docs/DATA.md): database, data files, backups, and deletion
 - [docs/TECHNICAL.md](docs/TECHNICAL.md): how it works and how the code is organised
 - [PLAN.md](PLAN.md): the original plan and the reasons behind decisions
+
+## License
+
+The code is released under the [MIT License](LICENSE).
+
+This does not cover:
+
+- The fonts in `app/static/fonts/`, which are under the SIL Open Font License. See the license files in that folder.
+- Images from Manor Lords in `app/knowledge/icons.png` and `tests/shots/`, which belong to the makers of the game.
